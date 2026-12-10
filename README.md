@@ -19,7 +19,7 @@
 
 ## 👋 About Me
 
-I'm a **Data Engineer at LTM** based in Pune, India, with a background in **Artificial Intelligence and Data Science**. My core skills include **Data Engineering, PySpark, SQL, and Python**. I completed my B.E. at **PES Modern College of Engineering, Pune** (2022–2026; CGPA: **7.57**).
+I'm a **Data Engineer at LTM** based in Pune, India, with a background in **Artificial Intelligence and Data Science**. My core skills include **Data Engineering, PySpark, SQL, and Python**. I am pursuing a B.E. at **PES Modern College of Engineering, Pune** (2022–2026, expected) with a CGPA of **7.57**.
 
 ---
 
@@ -99,9 +99,12 @@ A responsive portfolio with Flask JSON API endpoints for dynamic project, skills
 
 ---
 
-## 📜 Certification
+## 📜 Certifications
 
-**NPTEL — Programming, Data Structures, and Algorithms using Python** · *IIT Madras, July–September 2025*
+- **NPTEL — Programming, Data Structures, and Algorithms using Python** · IIT Madras, July–September 2025
+- Introduction to the Threat Landscape 2.0
+- Getting Started with Artificial Intelligence
+- AWS Academy Graduate - AWS Academy Cloud Foundations
 
 ---
 
