@@ -1,8 +1,10 @@
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/1ec057ee-6300-46e6-acb5-1bd9bc3b1806" width="200" height="200" style="border-radius: 50%; object-fit: cover;" />
+  <img src="./src/pic.png" width="200" height="200" alt="Jeevan Bade profile photo" style="border-radius: 50%; object-fit: cover;" />
   <br><br>
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=450&lines=Hi%2C+I'm+Jeevan+%F0%9F%91%8B;Data Engineer+%7C+Python+Developer;Building+ML+%26+Web+Applications" alt="Typing SVG" />
+  <h2>Jeevan Bade</h2>
+  <p><strong>Data Engineer at LTM | Data Engineering | PySpark | SQL</strong></p>
+  <p>Based in Pune/Pimpri-Chinchwad, I work in data engineering and build data solutions with PySpark and SQL.</p>
+  <p><strong>Education:</strong> B.E. in Artificial Intelligence and Data Science, Progressive Education Society's Modern College of Engineering (2022-2026).</p>
 </div>
 
 ## 🛠️ Tech Stack
@@ -41,6 +43,12 @@
     <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" style="transition: transform 0.3s ease-in-out;" onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'"/>
   </a>
   <br>
+  <a href="https://spark.apache.org/docs/latest/api/python/">
+    <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark" />
+  </a>
+  <a href="https://www.w3schools.com/sql/">
+    <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
+  </a>
   <a href="https://scikit-learn.org" target="_blank">
     <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" style="transition: transform 0.3s ease-in-out;" onmouseover="this.style.transform='scale(1.1) translateY(-3px)'" onmouseout="this.style.transform='scale(1) translateY(0)'" />
   </a>
