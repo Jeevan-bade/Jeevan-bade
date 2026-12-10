@@ -16,7 +16,7 @@
 
 ## Hi, I'm Jeevan 👋
 
-I build software with **Python**, from data-focused applications to web tools. I'm especially interested in data engineering, machine learning, and turning ideas into useful products.
+I'm especially interested in data engineering, machine learning, and turning ideas into useful products.
 
 ## Selected Work
 
