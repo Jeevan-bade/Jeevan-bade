@@ -4,7 +4,7 @@
 <h1 align="center">Jeevan Bade</h1>
 
 <h3 align="center">
-  Python Developer | Data Engineering | Applied AI
+  Python Developer | Data Engineering 
 </h3>
 
 <p align="center">
